@@ -1,0 +1,6 @@
+{
+  "name": "Mainframe Migration Discovery & Assessment",
+  "description": "An interactive z/OS telemetry analysis dashboard maps RACF security, CICS performance, Sequential/VSAM datasets, DB2 accounting, and IP network ingress for cloud migration planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
